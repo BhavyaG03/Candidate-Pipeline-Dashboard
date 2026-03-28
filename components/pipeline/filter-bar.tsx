@@ -52,11 +52,11 @@ export function FilterBar({ className }: { className?: string }) {
     setSearchQuery(debounced)
   }, [debounced, setSearchQuery])
 
-  React.useEffect(() => {
+  /* React.useEffect(() => {
     if (searchQuery === "" && localSearch !== "") {
       setLocalSearch("")
     }
-  }, [searchQuery, localSearch])
+  }, [searchQuery, localSearch]) */
 
   const filtersActive =
     stageFilter.length > 0 ||
